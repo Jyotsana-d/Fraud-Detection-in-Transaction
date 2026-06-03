@@ -1,0 +1,52 @@
+{
+    "confusion_matrix": {
+        "tn": 19904,
+        "fp": 52,
+        "fn": 48,
+        "tp": 1639
+    },
+    "scores": {
+        "precision": 0.9692489651094027,
+        "recall": 0.971547125074096,
+        "f1_score": 0.970396684428656
+    },
+    "feature_importance": [
+        {
+            "name": "amount",
+            "value": 0.23177063690349506
+        },
+        {
+            "name": "oldbalanceOrg",
+            "value": 0.2820996379006417
+        },
+        {
+            "name": "newbalanceOrig",
+            "value": 0.09892626334213667
+        },
+        {
+            "name": "oldbalanceDest",
+            "value": 0.06657499358542676
+        },
+        {
+            "name": "newbalanceDest",
+            "value": 0.16960265087413734
+        },
+        {
+            "name": "type_TRANSFER",
+            "value": 0.12144335933992156
+        },
+        {
+            "name": "type_CASH_OUT",
+            "value": 0.02958245805424111
+        }
+    ],
+    "distribution": {
+        "legitimate": 100000,
+        "fraud": 8213
+    },
+    "report": {
+        "accuracy": 0.9953795684516934,
+        "legit_f1": 0.9974942367445124,
+        "fraud_f1": 0.970396684428656
+    }
+}

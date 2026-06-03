@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+scikit-learn
+pandas
+numpy
+joblib
+passlib
+bcrypt
+kagglehub  
+python-multipart

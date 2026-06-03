@@ -1,0 +1,247 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "username": "abha",
+            "password_hash": "$2b$12$DY4XIQaXiR/8Q1nUYQei0unsx2m2vt11GH5cFGsXzqepVBTBDOuSq"
+        },
+        {
+            "id": 2,
+            "username": "jojo",
+            "password_hash": "$2b$12$BIrnGIDFg6k4tS0vb6v2/OU6XRhzWhP8utkl/PL4ppAu7YwAIJl9O"
+        },
+        {
+            "id": 3,
+            "username": "SPRAYISHI",
+            "password_hash": "$2b$12$ziYIT/YvJVTWi8TnqNEE.OWHX8hySkG41B7tNV7WMrIQBH0g0mPui"
+        },
+        {
+            "id": 4,
+            "username": "SWARNIM",
+            "password_hash": "$2b$12$VjUL6qzepCxPeBvl.xtg7eeEKGvJ5AkvfHRgAzejmd8t9Bhg5nNB."
+        },
+        {
+            "id": 5,
+            "username": "jypotsana",
+            "password_hash": "$2b$12$JpYRYwtMWMfFHHdIUFbzWuHU1VXEkriXkH/UeMjHhX.wv1GY/nh0a"
+        }
+    ],
+    "transactions": [
+        {
+            "id": 1,
+            "username": "jojo",
+            "amount": 10000.0,
+            "oldbalanceOrg": 100000.0,
+            "newbalanceOrig": 109999.0,
+            "oldbalanceDest": 5.0,
+            "newbalanceDest": 10005.0,
+            "type": "TRANSFER",
+            "is_fraud": 0,
+            "timestamp": "2026-04-08 06:47:22"
+        },
+        {
+            "id": 2,
+            "username": "jojo",
+            "amount": 1000000.0,
+            "oldbalanceOrg": 10000000.0,
+            "newbalanceOrig": 10999898.0,
+            "oldbalanceDest": 500.0,
+            "newbalanceDest": 1000500.0,
+            "type": "TRANSFER",
+            "is_fraud": 0,
+            "timestamp": "2026-04-08 06:48:09"
+        },
+        {
+            "id": 3,
+            "username": "jojo",
+            "amount": 100000000.0,
+            "oldbalanceOrg": 1000000000.0,
+            "newbalanceOrig": 1099989800.0,
+            "oldbalanceDest": 50000.0,
+            "newbalanceDest": 100050000.0,
+            "type": "TRANSFER",
+            "is_fraud": 0,
+            "timestamp": "2026-04-08 06:48:27"
+        },
+        {
+            "id": 4,
+            "username": "jojo",
+            "amount": 5000000.0,
+            "oldbalanceOrg": 1000000000.0,
+            "newbalanceOrig": 1099989800.0,
+            "oldbalanceDest": 50000.0,
+            "newbalanceDest": 100050000.0,
+            "type": "TRANSFER",
+            "is_fraud": 0,
+            "timestamp": "2026-04-08 06:48:43"
+        },
+        {
+            "id": 5,
+            "username": "jojo",
+            "amount": 60000.0,
+            "oldbalanceOrg": 60000.0,
+            "newbalanceOrig": 0.0,
+            "oldbalanceDest": 0.0,
+            "newbalanceDest": 60000.0,
+            "type": "TRANSFER",
+            "is_fraud": 0,
+            "timestamp": "2026-04-08 06:49:21"
+        },
+        {
+            "id": 6,
+            "username": "jojo",
+            "amount": 60000.0,
+            "oldbalanceOrg": 60000.0,
+            "newbalanceOrig": 0.0,
+            "oldbalanceDest": 0.0,
+            "newbalanceDest": 60000.0,
+            "type": "TRANSFER",
+            "is_fraud": 0,
+            "timestamp": "2026-04-08 06:51:25"
+        },
+        {
+            "id": 7,
+            "username": "jojo",
+            "amount": 600000.0,
+            "oldbalanceOrg": 600000.0,
+            "newbalanceOrig": 0.0,
+            "oldbalanceDest": 0.0,
+            "newbalanceDest": 600000.0,
+            "type": "TRANSFER",
+            "is_fraud": 0,
+            "timestamp": "2026-04-08 06:51:45"
+        },
+        {
+            "id": 8,
+            "username": "jojo",
+            "amount": 60000.0,
+            "oldbalanceOrg": 60000.0,
+            "newbalanceOrig": 0.0,
+            "oldbalanceDest": 0.0,
+            "newbalanceDest": 60000.0,
+            "type": "TRANSFER",
+            "is_fraud": 1,
+            "timestamp": "2026-04-08 06:56:02"
+        },
+        {
+            "id": 9,
+            "username": "jojo",
+            "amount": 1000.0,
+            "oldbalanceOrg": 1000.0,
+            "newbalanceOrig": 0.0,
+            "oldbalanceDest": 0.0,
+            "newbalanceDest": 1000.0,
+            "type": "TRANSFER",
+            "is_fraud": 0,
+            "timestamp": "2026-04-08 06:56:33"
+        },
+        {
+            "id": 10,
+            "username": "jojo",
+            "amount": 1000.0,
+            "oldbalanceOrg": 1000.0,
+            "newbalanceOrig": 0.0,
+            "oldbalanceDest": 0.0,
+            "newbalanceDest": 1000.0,
+            "type": "CASH_OUT",
+            "is_fraud": 0,
+            "timestamp": "2026-04-08 06:57:30"
+        },
+        {
+            "id": 11,
+            "username": "jojo",
+            "amount": 60000.0,
+            "oldbalanceOrg": 60000.0,
+            "newbalanceOrig": 0.0,
+            "oldbalanceDest": 0.0,
+            "newbalanceDest": 60000.0,
+            "type": "CASH_OUT",
+            "is_fraud": 1,
+            "timestamp": "2026-04-08 06:57:44"
+        },
+        {
+            "id": 12,
+            "username": "jojo",
+            "amount": 60000.0,
+            "oldbalanceOrg": 60000.0,
+            "newbalanceOrig": 0.0,
+            "oldbalanceDest": 0.0,
+            "newbalanceDest": 60000.0,
+            "type": "PAYMENT",
+            "is_fraud": 1,
+            "timestamp": "2026-04-08 06:57:57"
+        },
+        {
+            "id": 13,
+            "username": "jojo",
+            "amount": 1000.0,
+            "oldbalanceOrg": 1000.0,
+            "newbalanceOrig": 0.0,
+            "oldbalanceDest": 0.0,
+            "newbalanceDest": 1000.0,
+            "type": "PAYMENT",
+            "is_fraud": 0,
+            "timestamp": "2026-04-08 06:58:11"
+        },
+        {
+            "id": 14,
+            "username": "jojo",
+            "amount": 1000.0,
+            "oldbalanceOrg": 1000.0,
+            "newbalanceOrig": 0.0,
+            "oldbalanceDest": 0.0,
+            "newbalanceDest": 0.0,
+            "type": "PAYMENT",
+            "is_fraud": 0,
+            "timestamp": "2026-04-08 06:58:17"
+        },
+        {
+            "id": 15,
+            "username": "jojo",
+            "amount": 10000.0,
+            "oldbalanceOrg": 15000.0,
+            "newbalanceOrig": 5000.0,
+            "oldbalanceDest": 10000.0,
+            "newbalanceDest": 20000.0,
+            "type": "PAYMENT",
+            "is_fraud": 0,
+            "timestamp": "2026-04-08 09:29:41"
+        },
+        {
+            "id": 16,
+            "username": "SWARNIM",
+            "amount": 1000.0,
+            "oldbalanceOrg": 5000.0,
+            "newbalanceOrig": 4000.0,
+            "oldbalanceDest": 0.0,
+            "newbalanceDest": 1000.0,
+            "type": "TRANSFER",
+            "is_fraud": 0,
+            "timestamp": "2026-04-08 11:27:47"
+        },
+        {
+            "id": 17,
+            "username": "jojo",
+            "amount": 60000.0,
+            "oldbalanceOrg": 60100.0,
+            "newbalanceOrig": 100.0,
+            "oldbalanceDest": 0.0,
+            "newbalanceDest": 60000.0,
+            "type": "TRANSFER",
+            "is_fraud": 1,
+            "timestamp": "2026-04-09 05:22:03"
+        },
+        {
+            "id": 18,
+            "username": "jypotsana",
+            "amount": 10000.0,
+            "oldbalanceOrg": 10000.0,
+            "newbalanceOrig": 9000.0,
+            "oldbalanceDest": 0.0,
+            "newbalanceDest": 1000.0,
+            "type": "TRANSFER",
+            "is_fraud": 0,
+            "timestamp": "2026-04-09 06:17:54"
+        }
+    ]
+}
